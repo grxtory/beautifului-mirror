@@ -1,0 +1,14 @@
+{
+  "name": "beautifului-mirror",
+  "version": "1.0.0",
+  "description": "Local mirror of Beautiful UI copy-paste components (AI-native interface primitives)",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "liveline": "^0.0.7",
+    "glimm": "^0.3.0"
+  }
+}
